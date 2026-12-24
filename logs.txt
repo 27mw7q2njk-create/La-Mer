@@ -1,0 +1,302 @@
+    simulation 2 : 8x8, 4 agents      
+ile placee en (7,6) : Ile(Ile0)
+ile placee en (6,4) : Ile(Ile1 -> ONE PIECE ICI)
+ile placee en (7,2) : Ile(Ile2)
+ile placee en (1,2) : Ile(Ile3)
+ile placee en (2,2) : Ile(Ile4)
+
+agent cree : Luffy Monkey (vie=3.0, niveau=2.0) [PirateElite, prime=187108]
+agent cree : Luffy Monkey (vie=3.0, niveau=2.0) [ChasseurPrimeElite, primes=0 Berry]
+agent cree : Luffy Monkey (vie=3.0, niveau=1.0) [Pirate, prime=878684]
+agent cree : Luffy Monkey (vie=3.0, niveau=1.0) [ChasseurPrime, primes=0 Berry]
+
+     TOUR 1    
+Luffy Monkey se deplace en (3,6)
+Luffy Monkey ramasse un poisson, vie = 4.0
+Luffy Monkey se deplace en (3,7)
+Luffy Monkey se deplace en (3,7)
+Luffy Monkey se deplace en (3,7)
+Luffy Monkey combat contre Luffy Monkey
+Luffy Monkey a gagne !
+Luffy Monkey recupere la prime de 878684 Berry
+Luffy Monkey a 2.0 vie(s)
+Luffy Monkey combat contre Luffy Monkey
+Luffy Monkey a gagne !
+Luffy Monkey a 2.0 vie(s)
+un banc de poissons se reproduit ! quantite = 2
+
+     TOUR 2    
+Luffy Monkey se deplace en (3,6)
+Luffy Monkey se deplace en (1,8)
+Luffy Monkey se deplace en (5,6)
+Luffy Monkey se deplace en (7,6)
+Luffy Monkey arrive sur Ile(Ile0)
+un banc de poissons se reproduit ! quantite = 2
+un banc de poissons se reproduit ! quantite = 2
+
+     TOUR 3    
+Luffy Monkey se deplace en (3,7)
+Luffy Monkey se deplace en (2,1)
+Luffy Monkey se deplace en (3,5)
+Luffy Monkey se deplace en (3,5)
+Luffy Monkey combat contre Luffy Monkey
+Luffy Monkey a gagne !
+Luffy Monkey recupere la prime de 878684 Berry
+Luffy Monkey a 1.0 vie(s)
+un banc de poissons se reproduit ! quantite = 2
+un banc de poissons se reproduit ! quantite = 2
+un banc de poissons se reproduit ! quantite = 2
+un banc de poissons se reproduit ! quantite = 2
+
+     TOUR 4    
+Luffy Monkey se deplace en (6,5)
+Luffy Monkey se deplace en (1,2)
+Luffy Monkey arrive sur Ile(Ile3)
+Luffy Monkey se deplace en (7,2)
+Luffy Monkey arrive sur Ile(Ile2)
+Luffy Monkey se deplace en (1,5)
+Luffy Monkey ramasse un poisson, vie = 3.0
+un banc de poissons se reproduit ! quantite = 2
+
+     TOUR 5    
+Luffy Monkey se deplace en (6,7)
+Luffy Monkey se deplace en (3,4)
+Luffy Monkey ramasse un poisson, vie = 4.0
+Luffy Monkey se deplace en (4,3)
+Luffy Monkey se deplace en (2,3)
+un banc de poissons se reproduit ! quantite = 3
+un banc de poissons se reproduit ! quantite = 3
+un banc de poissons se reproduit ! quantite = 3
+
+     TOUR 6    
+Luffy Monkey se deplace en (7,5)
+Luffy Monkey se deplace en (1,4)
+Luffy Monkey se deplace en (1,5)
+Luffy Monkey se deplace en (8,8)
+
+     TOUR 7    
+Luffy Monkey se deplace en (5,4)
+Luffy Monkey se deplace en (8,7)
+Luffy Monkey ramasse un poisson, vie = 5.0
+Luffy Monkey se deplace en (1,3)
+Luffy Monkey se deplace en (6,5)
+un banc de poissons se reproduit ! quantite = 4
+un banc de poissons se reproduit ! quantite = 3
+
+     TOUR 8    
+Luffy Monkey se deplace en (2,8)
+Luffy Monkey se deplace en (8,2)
+Luffy Monkey ramasse un fruit, vie = 5.5
+Luffy Monkey se deplace en (4,1)
+Luffy Monkey se deplace en (6,4)
+Luffy Monkey arrive sur Ile(Ile1 -> ONE PIECE ICI)
+un banc de poissons se reproduit ! quantite = 3
+un banc de poissons se reproduit ! quantite = 4
+un banc de poissons se reproduit ! quantite = 5
+
+     TOUR 9    
+Luffy Monkey se deplace en (1,6)
+Luffy Monkey ramasse un fruit, vie = 4.5
+Luffy Monkey se deplace en (3,5)
+Luffy Monkey se deplace en (6,1)
+Luffy Monkey ramasse un poisson, vie = 2.0
+Luffy Monkey se deplace en (7,2)
+Luffy Monkey arrive sur Ile(Ile2)
+un banc de poissons se reproduit ! quantite = 3
+un banc de poissons se reproduit ! quantite = 4
+
+     TOUR 10    
+Luffy Monkey se deplace en (4,1)
+Luffy Monkey se deplace en (7,8)
+Luffy Monkey se deplace en (7,5)
+Luffy Monkey se deplace en (7,4)
+un banc de poissons se reproduit ! quantite = 2
+
+    BILAN FINAL    
+Luffy Monkey a 4.5 vie(s)
+Luffy Monkey a 5.5 vie(s)
+Luffy Monkey a 2.0 vie(s)
+Luffy Monkey a 3.0 vie(s)
+total primes recuperees : 1757368 Berry
+le One Piece n'a pas ete trouve
+
+
+
+--- simulation 2 : 8x8, 4 agents ---
+ile placee en (6,6) : Ile(Ile0)
+ile placee en (7,2) : Ile(Ile1)
+ile placee en (3,2) : Ile(Ile2)
+ile placee en (2,8) : Ile(Ile3 - ONE PIECE ICI)
+ile placee en (3,6) : Ile(Ile4)
+
+agent cree : Luffy Portgas (vie=3.0, niveau=2.0) [PirateElite, prime=35246]
+agent cree : Luffy Monkey (vie=3.0, niveau=2.0) [ChasseurPrimeElite, primes=0 Berry]
+agent cree : Ace Kozuki (vie=3.0, niveau=1.0) [Pirate, prime=138361]
+agent cree : Zoro Portgas (vie=3.0, niveau=1.0) [ChasseurPrime, primes=0 Berry]
+
+=== TOUR 1 ===
+Luffy Portgas se deplace en (6,8)
+Luffy Monkey se deplace en (7,6)
+Ace Kozuki se deplace en (6,5)
+Zoro Portgas se deplace en (5,1)
+un banc de poissons se reproduit ! quantite = 2
+un banc de poissons se reproduit ! quantite = 2
+un banc de poissons se reproduit ! quantite = 2
+
+=== TOUR 2 ===
+Luffy Portgas se deplace en (8,4)
+Luffy Monkey se deplace en (2,4)
+Ace Kozuki se deplace en (4,3)
+Ace Kozuki ramasse un fruit, vie = 3.5
+Zoro Portgas se deplace en (4,3)
+Ace Kozuki combat contre Zoro Portgas
+Ace Kozuki a gagne !
+Zoro Portgas a 2.0 vie(s)
+un banc de poissons se reproduit ! quantite = 2
+
+=== TOUR 3 ===
+Luffy Portgas se deplace en (6,7)
+Luffy Monkey se deplace en (8,5)
+Ace Kozuki se deplace en (6,4)
+Zoro Portgas se deplace en (3,1)
+un banc de poissons se reproduit ! quantite = 3
+un banc de poissons se reproduit ! quantite = 2
+
+=== TOUR 4 ===
+Luffy Portgas se deplace en (4,4)
+Luffy Portgas ramasse un fruit, vie = 3.5
+Luffy Monkey se deplace en (1,4)
+Ace Kozuki se deplace en (8,2)
+Ace Kozuki ramasse un poisson, vie = 4.5
+Zoro Portgas se deplace en (6,3)
+Zoro Portgas ramasse un fruit, vie = 2.5
+un banc de poissons se reproduit ! quantite = 3
+un banc de poissons se reproduit ! quantite = 2
+un banc de poissons se reproduit ! quantite = 3
+un banc de poissons se reproduit ! quantite = 3
+
+=== TOUR 5 ===
+Luffy Portgas se deplace en (3,7)
+Luffy Monkey se deplace en (5,6)
+Luffy Monkey ramasse un fruit, vie = 3.5
+Ace Kozuki se deplace en (7,8)
+Ace Kozuki ramasse un poisson, vie = 5.5
+Zoro Portgas se deplace en (5,7)
+un banc de poissons se reproduit ! quantite = 2
+
+=== TOUR 6 ===
+Luffy Portgas se deplace en (8,4)
+Luffy Monkey se deplace en (1,1)
+Ace Kozuki se deplace en (1,1)
+Zoro Portgas se deplace en (8,3)
+Zoro Portgas ramasse un poisson, vie = 3.5
+Luffy Monkey combat contre Ace Kozuki
+Ace Kozuki a gagne !
+Luffy Monkey a 2.5 vie(s)
+un banc de poissons se reproduit ! quantite = 2
+un banc de poissons se reproduit ! quantite = 4
+un banc de poissons se reproduit ! quantite = 2
+
+=== TOUR 7 ===
+Luffy Portgas se deplace en (5,1)
+Luffy Monkey se deplace en (5,6)
+Ace Kozuki se deplace en (5,8)
+Ace Kozuki ramasse un poisson, vie = 6.5
+Zoro Portgas se deplace en (5,1)
+Luffy Portgas combat contre Zoro Portgas
+Luffy Portgas a gagne !
+Zoro Portgas a 2.5 vie(s)
+un banc de poissons se reproduit ! quantite = 3
+un banc de poissons se reproduit ! quantite = 4
+un banc de poissons se reproduit ! quantite = 3
+
+=== TOUR 8 ===
+Luffy Portgas se deplace en (3,4)
+Luffy Monkey se deplace en (1,2)
+Ace Kozuki se deplace en (4,6)
+Zoro Portgas se deplace en (8,5)
+un banc de poissons se reproduit ! quantite = 2
+un banc de poissons se reproduit ! quantite = 5
+un banc de poissons se reproduit ! quantite = 3
+
+=== TOUR 9 ===
+Luffy Portgas se deplace en (8,8)
+Luffy Monkey se deplace en (5,7)
+Ace Kozuki se deplace en (2,3)
+Zoro Portgas se deplace en (8,2)
+un banc de poissons se reproduit ! quantite = 4
+un banc de poissons se reproduit ! quantite = 5
+un banc de poissons se reproduit ! quantite = 4
+
+=== TOUR 10 ===
+Luffy Portgas se deplace en (6,1)
+Luffy Monkey se deplace en (8,8)
+Ace Kozuki se deplace en (1,6)
+Zoro Portgas se deplace en (7,2)
+Zoro Portgas arrive sur Ile(Ile1)
+un banc de poissons se reproduit ! quantite = 5
+un banc de poissons se reproduit ! quantite = 4
+un banc de poissons se reproduit ! quantite = 5
+
+=== BILAN FINAL ===
+Luffy Portgas a 3.5 vie(s)
+Luffy Monkey a 2.5 vie(s)
+Ace Kozuki a 6.5 vie(s)
+Zoro Portgas a 2.5 vie(s)
+total primes recuperees : 0 Berry
+le One Piece n'a pas ete trouve
+
+
+    simulation 1 : 10x10, 6 agents    
+ile placee en (8,8) : Ile(Ile0)
+ile placee en (8,2) : Ile(Ile1)
+ile placee en (4,10) : Ile(Ile2)
+ile placee en (1,4) : Ile(Ile3 -> ONE PIECE ICI)
+ile placee en (9,5) : Ile(Ile4)
+
+agent cree : Luffy Monkey (vie=3.0, niveau=2.0) [PirateElite, prime=541127]
+agent cree : Luffy Monkey (vie=3.0, niveau=2.0) [ChasseurPrimeElite, primes=0 Berry]
+agent cree : Luffy Monkey (vie=3.0, niveau=1.0) [Pirate, prime=482652]
+agent cree : Luffy Monkey (vie=3.0, niveau=1.0) [ChasseurPrime, primes=0 Berry]
+agent cree : Luffy Monkey (vie=3.0, niveau=1.0) [Pirate, prime=141700]
+agent cree : Luffy Monkey (vie=3.0, niveau=1.0) [ChasseurPrime, primes=0 Berry]
+
+     TOUR 1    
+Luffy Monkey se deplace en (7,7)
+Luffy Monkey se deplace en (5,10)
+Luffy Monkey se deplace en (8,1)
+Luffy Monkey se deplace en (9,4)
+Luffy Monkey se deplace en (10,2)
+Luffy Monkey se deplace en (1,10)
+un banc de poissons se reproduit ! quantite = 2
+un banc de poissons se reproduit ! quantite = 2
+un banc de poissons se reproduit ! quantite = 2
+
+     TOUR 2    
+Luffy Monkey se deplace en (6,5)
+Luffy Monkey ramasse un fruit, vie = 3.5
+Luffy Monkey se deplace en (5,4)
+Luffy Monkey se deplace en (6,6)
+Luffy Monkey se deplace en (5,4)
+Luffy Monkey se deplace en (6,7)
+Luffy Monkey se deplace en (9,8)
+un banc de poissons se reproduit ! quantite = 2
+un banc de poissons se reproduit ! quantite = 2
+
+     TOUR 3    
+Luffy Monkey se deplace en (1,4)
+Luffy Monkey arrive sur Ile(Ile3 -> ONE PIECE ICI)
+Luffy Monkey a trouve le ONE PIECE !!!
+    BILAN FINAL    
+Luffy Monkey a 3.5 vie(s)
+Luffy Monkey a 3.0 vie(s)
+Luffy Monkey a 3.0 vie(s)
+Luffy Monkey a 3.0 vie(s)
+Luffy Monkey a 3.0 vie(s)
+Luffy Monkey a 3.0 vie(s)
+total primes recuperees : 0 Berry
+le One Piece a ete trouve !
+
+
+    test exception     
+exception attrapee : le terrain est trop petit 
